@@ -1,0 +1,11 @@
+{
+    "model_name": "IsolationForest_Champion",
+    "n_estimators": 150,
+    "score_threshold": 0.6367,
+    "target_precision": 0.6,
+    "measured_precision_top_1pct": 0.93,
+    "measured_roc_auc": 0.9495,
+    "contamination": 0.01,
+    "export_date": "2026-10-28",
+    "status": "PRODUCTION_CHAMPION"
+}
