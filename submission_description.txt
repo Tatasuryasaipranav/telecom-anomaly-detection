@@ -11,3 +11,6 @@ To capture multi-dimensional anomalies without historical labels, we engineered 
 Every flagged record is mapped to a human-readable Reason Code (RC-TOW-01 through RC-ML-07), severity tier, plain-English explanation, and actionable field recommendation, ensuring non-technical reviewers can act immediately. The scoring engine is packaged as a daily batch pipeline (batch_scoring_job.py) that processes daily partitions in ~22 seconds and populates an SQLite review table (telecom_review.db). An interactive Streamlit dashboard (app.py) provides real-time triage, one-click feedback capture, and an adaptive feedback loop (stretch requirement) that dynamically re-tunes decision thresholds weekly based on confirmed true vs false alerts. 
 
 The system achieves a 98.8% reduction in manual review workload, 100% alert explainability, and includes comprehensive engineering mitigations for common telecom false positives (festive streaming surges and emergency failover synchronization lag). Full deliverables include the Jupyter notebook, scoring script, review dashboard, methodology note, and formal Word report.
+
+Live Deployed Dashboard: https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/
+GitHub Repository: https://github.com/Tatasuryasaipranav/telecom-anomaly-detection

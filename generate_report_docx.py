@@ -79,14 +79,15 @@ def create_report():
     run_sub.font.color.rgb = BLUE
 
     # Metadata Box
-    tbl_meta = doc.add_table(rows=5, cols=2)
+    tbl_meta = doc.add_table(rows=6, cols=2)
     tbl_meta.alignment = WD_TABLE_ALIGNMENT.CENTER
     meta_info = [
         ("Client Organization:", "Ananthapuri Fibre Broadband (Thiruvananthapuram Circle, Kerala)"),
+        ("Live Deployed Hub:", "https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/"),
+        ("GitHub Repository:", "https://github.com/Tatasuryasaipranav/telecom-anomaly-detection"),
         ("Project Scope:", "2,000,000 Multi-Domain Telecom Records (Usage, Recharge, Complaints, MNP)"),
-        ("Primary Deliverable:", "Unsupervised ML Pipeline, Daily Batch Scoring Job, Streamlit Triage Hub"),
-        ("Target Performance:", "Precision @ Top 1% ≥ 60.0% | Workload Reduction ≥ 50% | 100% Explainability"),
-        ("Status & Classification:", "Production-Ready Candidate | Enterprise Operational Report")
+        ("Primary Deliverables:", "Unsupervised ML Pipeline, Daily Batch Scoring Job, Streamlit Triage Hub"),
+        ("Target Performance:", "Precision @ Top 1% ≥ 60.0% | Workload Reduction ≥ 50% | 100% Explainability")
     ]
     for row_idx, (k, v) in enumerate(meta_info):
         c1, c2 = tbl_meta.rows[row_idx].cells

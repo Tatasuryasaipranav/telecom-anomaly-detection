@@ -1,7 +1,8 @@
 # 📡 Telecom Anomaly Detection System
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)
-[![Open in Streamlit](https://img.shields.io/badge/Streamlit%20Cloud-Live%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)
+[![Live Web App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/)
+[![Open in Streamlit](https://img.shields.io/badge/Streamlit%20Cloud-Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tatasuryasaipranav/telecom-anomaly-detection)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C.svg?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.8-F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
@@ -11,13 +12,12 @@
 
 ---
 
-## 🌐 Live Interactive Dashboard & Cloud Deployment
+## 🌐 Live Interactive Web App
 
-> **🚀 Click to Launch the Live Web App:**  
-> ### 👉 **[Launch Live Streamlit Dashboard](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)**  
-> *Click the button above to launch or view the live interactive dashboard directly in your web browser with zero local installation!*
-
----
+> ### 🚀 **Live Production Dashboard URL:**  
+> ### 👉 **[https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/](https://tatasuryasaipranav-telecom-anomaly-detection-app-quahiv.streamlit.app/)**  
+> 
+> *Click the link above to immediately test and interact with the live deployed triage hub directly in your browser. No setup or installation required!*
 
 ---
 
