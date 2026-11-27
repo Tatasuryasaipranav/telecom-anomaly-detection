@@ -1,12 +1,23 @@
 # 📡 Telecom Anomaly Detection System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)
+[![Open in Streamlit](https://img.shields.io/badge/Streamlit%20Cloud-Live%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.66-FF4B4B.svg?style=flat&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.10-EE4C2C.svg?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.8-F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 > **Automated detection of fraud, infrastructure unmapped nodes, zombie billing leaks, and physical optical faults for Ananthapuri Fibre Broadband Provider (Thiruvananthapuram Circle, Kerala).**
+
+---
+
+## 🌐 Live Interactive Dashboard & Cloud Deployment
+
+> **🚀 Click to Launch the Live Web App:**  
+> ### 👉 **[Launch Live Streamlit Dashboard](https://share.streamlit.io/deploy?repository=Tatasuryasaipranav/telecom-anomaly-detection&branch=main&mainModule=app.py)**  
+> *Click the button above to launch or view the live interactive dashboard directly in your web browser with zero local installation!*
+
+---
 
 ---
 
